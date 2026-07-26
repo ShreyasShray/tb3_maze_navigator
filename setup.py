@@ -25,6 +25,7 @@ setup(
     entry_points={
         'console_scripts': [
             'wall_follower = maze_navigator.wall_follower:main',
+            'sector_scan_node = maze_navigator.sector_scan_node:main',
         ],
     },
 )
